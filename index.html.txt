@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Қазақ Салт-Дәстүр Энциклопедиясы</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>🇰🇿 Қазақтың Салт-Дәстүрлері</h1>
+
+<nav>
+
+<a href="index.html">Home</a>
+<a href="traditions.html">Traditions</a>
+<a href="map.html">Map</a>
+<a href="quiz.html">Quiz</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h2>Қазақ мәдениетінің энциклопедиясы</h2>
+<p>100+ салт дәстүр</p>
+
+</section>
+
+<section class="features">
+
+<div class="card">
+
+<h3>📚 Энциклопедия</h3>
+<p>Қазақ дәстүрлері толық сипаттамамен</p>
+
+</div>
+
+<div class="card">
+
+<h3>🗺 Қазақстан картасы</h3>
+<p>Аймақтық дәстүрлер</p>
+
+</div>
+
+<div class="card">
+
+<h3>🧠 Тест</h3>
+<p>20 сұрақтан тұратын білім тексеру</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 Kazakh Traditions</p>
+
+</footer>
+
+</body>
+</html>
